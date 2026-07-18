@@ -1,0 +1,16 @@
+node_modules
+dist
+build
+coverage
+*.tsbuildinfo
+.git
+.github
+.husky
+.env
+.env.*
+*.log
+.DS_Store
+.vscode
+.idea
+docker-compose.yml
+README.md
